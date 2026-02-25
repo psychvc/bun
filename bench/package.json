@@ -14,7 +14,7 @@
     "fdir": "^6.1.0",
     "mitata": "^0.1.6",
     "string-width": "7.1.0",
-    "zx": "^7.2.3"
+    "zx": "^8.8.5"
   },
   "scripts": {
     "ffi": "cd ffi && bun run deps && bun run build && bun run bench",
